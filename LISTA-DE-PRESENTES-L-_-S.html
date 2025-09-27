@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chá de Panela - Leandro & Sara</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #F1F0F0;
+      color: #1D1B1B;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #556B2F; /* verde oliva escuro */
+      color: #F1F0F0;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    section {
+      padding: 1.5rem;
+      margin: 1rem auto;
+      max-width: 800px;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+
+    h2 {
+      color: #556B2F;
+      border-bottom: 2px solid #AA9174;
+      padding-bottom: 0.5rem;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul li {
+      margin: 6px 0;
+      padding: 8px 12px;
+      background: #F1F0F0;
+      border-radius: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    ul li button {
+      background: #556B2F;
+      color: #fff;
+      border: none;
+      padding: 6px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: 0.3s;
+    }
+
+    ul li button:hover {
+      background: #AA9174;
+    }
+
+    .pix-section {
+      text-align: center;
+      padding: 2rem;
+      margin: 2rem auto;
+      background: #7C7878;
+      color: #fff;
+      border-radius: 12px;
+      max-width: 800px;
+    }
+
+    .pix-section h2 {
+      color: #F1F0F0;
+      border: none;
+      margin-bottom: 1rem;
+    }
+
+    .pix-option {
+      background: #AA9174;
+      margin: 1rem auto;
+      padding: 1rem;
+      border-radius: 8px;
+      color: #1D1B1B;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Chá de Panela - Leandro & Sara</h1>
+    <p>Escolha um presente e confirme pelo WhatsApp 📲</p>
+  </header>
+
+  <!-- SALA -->
+  <section>
+    <h2>Sala</h2>
+    <ul>
+      <li>Sofá <button onclick="sendGift('Sofá')">Presentear</button></li>
+      <li>Mesa de Centro <button onclick="sendGift('Mesa de Centro')">Presentear</button></li>
+      <li>Rack ou Painel de TV <button onclick="sendGift('Rack ou Painel de TV')">Presentear</button></li>
+      <li>Almofadas <button onclick="sendGift('Almofadas')">Presentear</button></li>
+      <li>Fronhas <button onclick="sendGift('Fronhas')">Presentear</button></li>
+      <li>Tapete <button onclick="sendGift('Tapete')">Presentear</button></li>
+      <li>Manta de sofá <button onclick="sendGift('Manta de sofá')">Presentear</button></li>
+      <li>Cortinas/persianas <button onclick="sendGift('Cortinas/persianas')">Presentear</button></li>
+      <li>TV <button onclick="sendGift('TV')">Presentear</button></li>
+      <li>Caixa de som <button onclick="sendGift('Caixa de som')">Presentear</button></li>
+      <li>Porta-copo de sofá <button onclick="sendGift('Porta-copo de sofá')">Presentear</button></li>
+    </ul>
+  </section>
+
+  <!-- QUARTO -->
+  <section>
+    <h2>Quarto</h2>
+    <ul>
+      <li>Cama <button onclick="sendGift('Cama')">Presentear</button></li>
+      <li>Guarda-Roupa <button onclick="sendGift('Guarda-Roupa')">Presentear</button></li>
+      <li>Penteadeira <button onclick="sendGift('Penteadeira')">Presentear</button></li>
+      <li>Espelho <button onclick="sendGift('Espelho')">Presentear</button></li>
+      <li>Tapetes <button onclick="sendGift('Tapetes')">Presentear</button></li>
+      <li>Cortinas <button onclick="sendGift('Cortinas')">Presentear</button></li>
+      <li>Abajur <button onclick="sendGift('Abajur')">Presentear</button></li>
+      <li>Protetor de Colchão <button onclick="sendGift('Protetor de Colchão')">Presentear</button></li>
+      <li>Lençóis <button onclick="sendGift('Lençóis')">Presentear</button></li>
+      <li>Cobre-leito <button onclick="sendGift('Cobre-leito')">Presentear</button></li>
+      <li>Colcha <button onclick="sendGift('Colcha')">Presentear</button></li>
+      <li>Edredom <button onclick="sendGift('Edredom')">Presentear</button></li>
+      <li>Travesseiro <button onclick="sendGift('Travesseiro')">Presentear</button></li>
+      <li>Fronhas <button onclick="sendGift('Fronhas')">Presentear</button></li>
+      <li>Sapateira <button onclick="sendGift('Sapateira')">Presentear</button></li>
+      <li>Ventilador / Ar-condicionado <button onclick="sendGift('Ventilador / Ar-condicionado')">Presentear</button></li>
+    </ul>
+  </section>
+
+  <!-- COZINHA -->
+  <section>
+    <h2>Cozinha</h2>
+    <ul>
+      <li>Jogo de Talheres <button onclick="sendGift('Jogo de Talheres')">Presentear</button></li>
+      <li>Jogo de Facas <button onclick="sendGift('Jogo de Facas')">Presentear</button></li>
+      <li>Colher de Pau <button onclick="sendGift('Colher de Pau')">Presentear</button></li>
+      <li>Jogo de Utensílios de Silicone <button onclick="sendGift('Jogo de Utensílios de Silicone')">Presentear</button></li>
+      <li>Jogo de Utensílios de Inox <button onclick="sendGift('Jogo de Utensílios de Inox')">Presentear</button></li>
+      <li>Organizador de Talheres <button onclick="sendGift('Organizador de Talheres')">Presentear</button></li>
+      <li>Escorredor de Vasilhas <button onclick="sendGift('Escorredor de Vasilhas')">Presentear</button></li>
+      <li>Jogo de Panelas <button onclick="sendGift('Jogo de Panelas')">Presentear</button></li>
+      <li>Panela de Pressão Elétrica <button onclick="sendGift('Panela de Pressão Elétrica')">Presentear</button></li>
+      <li>Jogo de Formas <button onclick="sendGift('Jogo de Formas')">Presentear</button></li>
+      <li>Jogo de Travessas <button onclick="sendGift('Jogo de Travessas')">Presentear</button></li>
+      <li>Jogo de Potes com Tampas <button onclick="sendGift('Jogo de Potes com Tampas')">Presentear</button></li>
+      <li>Boleira <button onclick="sendGift('Boleira')">Presentear</button></li>
+      <li>Queijeira <button onclick="sendGift('Queijeira')">Presentear</button></li>
+      <li>Jogo de Copos de Vidro <button onclick="sendGift('Jogo de Copos de Vidro')">Presentear</button></li>
+      <li>Jogo de Taças de Suco <button onclick="sendGift('Jogo de Taças de Suco')">Presentear</button></li>
+      <li>Jogo de Canecas <button onclick="sendGift('Jogo de Canecas')">Presentear</button></li>
+      <li>Pratos Rasos <button onclick="sendGift('Pratos Rasos')">Presentear</button></li>
+      <li>Pratos Fundos <button onclick="sendGift('Pratos Fundos')">Presentear</button></li>
+      <li>Conjunto de Bowls <button onclick="sendGift('Conjunto de Bowls')">Presentear</button></li>
+      <li>Pratos de Sobremesas <button onclick="sendGift('Pratos de Sobremesas')">Presentear</button></li>
+      <li>Colher de Sobremesa <button onclick="sendGift('Colher de Sobremesa')">Presentear</button></li>
+      <li>Jarra de Suco <button onclick="sendGift('Jarra de Suco')">Presentear</button></li>
+      <li>Garrafa Térmica de Café <button onclick="sendGift('Garrafa Térmica de Café')">Presentear</button></li>
+      <li>Copos medidores <button onclick="sendGift('Copos medidores')">Presentear</button></li>
+      <li>Porta Temperos <button onclick="sendGift('Porta Temperos')">Presentear</button></li>
+      <li>Fruteira <button onclick="sendGift('Fruteira')">Presentear</button></li>
+      <li>Divisores de Geladeira <button onclick="sendGift('Divisores de Geladeira')">Presentear</button></li>
+      <li>Suporte para facas <button onclick="sendGift('Suporte para facas')">Presentear</button></li>
+      <li>Potes herméticos <button onclick="sendGift('Potes herméticos')">Presentear</button></li>
+      <li>Geladeira <button onclick="sendGift('Geladeira')">Presentear</button></li>
+      <li>Micro-ondas <button onclick="sendGift('Micro-ondas')">Presentear</button></li>
+      <li>Liquidificador <button onclick="sendGift('Liquidificador')">Presentear</button></li>
+      <li>Air Fryer <button onclick="sendGift('Air Fryer')">Presentear</button></li>
+      <li>Sanduicheira <button onclick="sendGift('Sanduicheira')">Presentear</button></li>
+      <li>Mixer 3 em 1 <button onclick="sendGift('Mixer 3 em 1')">Presentear</button></li>
+      <li>Filtro de Água <button onclick="sendGift('Filtro de Água')">Presentear</button></li>
+      <li>Lava-Louças <button onclick="sendGift('Lava-Louças')">Presentear</button></li>
+      <li>Panela Elétrica <button onclick="sendGift('Panela Elétrica')">Presentear</button></li>
+      <li>Forno <button onclick="sendGift('Forno')">Presentear</button></li>
+      <li>Aparelho de Fondue <button onclick="sendGift('Aparelho de Fondue')">Presentear</button></li>
+      <li>Grill elétrico ou chapa <button onclick="sendGift('Grill elétrico ou chapa')">Presentear</button></li>
+      <li>Tábua de Cortar (Madeira) <button onclick="sendGift('Tábua de Cortar (Madeira)')">Presentear</button></li>
+      <li>Saleiro <button onclick="sendGift('Saleiro')">Presentear</button></li>
+      <li>Açucareiro <button onclick="sendGift('Açucareiro')">Presentear</button></li>
+      <li>Espremedor de Alho <button onclick="sendGift('Espremedor de Alho')">Presentear</button></li>
+      <li>Mesa <button onclick="sendGift('Mesa')">Presentear</button></li>
+      <li>Cadeiras <button onclick="sendGift('Cadeiras')">Presentear</button></li>
+      <li>Armário <button onclick="sendGift('Armário')">Presentear</button></li>
+      <li>Luvas de Forno <button onclick="sendGift('Luvas de Forno')">Presentear</button></li>
+      <li>Ralador <button onclick="sendGift('Ralador')">Presentear</button></li>
+      <li>Jogo de Potes Multiuso <button onclick="sendGift('Jogo de Potes Multiuso')">Presentear</button></li>
+    </ul>
+  </section>
+
+  <!-- LAVANDERIA -->
+  <section>
+    <h2>Lavanderia</h2>
+    <ul>
+      <li>Tábua de Passar <button onclick="sendGift('Tábua de Passar')">Presentear</button></li>
+      <li>Ferro a Vapor <button onclick="sendGift('Ferro a Vapor')">Presentear</button></li>
+      <li>Varal de Chão grande <button onclick="sendGift('Varal de Chão grande')">Presentear</button></li>
+      <li>Aspirador de Pó <button onclick="sendGift('Aspirador de Pó')">Presentear</button></li>
+      <li>Armário / Porta Produtos <button onclick="sendGift('Armário / Porta Produtos')">Presentear</button></li>
+      <li>Máquina Lava-Roupas <button onclick="sendGift('Máquina Lava-Roupas')">Presentear</button></li>
+    </ul>
+  </section>
+
+  <!-- BANHEIRO -->
+  <section>
+    <h2>Banheiro</h2>
+    <ul>
+      <li>Box / Cortina de Banho <button onclick="sendGift('Box / Cortina de Banho')">Presentear</button></li>
+      <li>Espelho <button onclick="sendGift('Espelho')">Presentear</button></li>
+      <li>Kit Acessórios <button onclick="sendGift('Kit Acessórios de Banheiro')">Presentear</button></li>
+      <li>Saboneteira / Dispenser <button onclick="sendGift('Saboneteira / Dispenser')">Presentear</button></li>
+      <li>Porta Escova de Dentes / Barbeador <button onclick="sendGift('Porta Escova de Dentes / Barbeador')">Presentear</button></li>
+      <li>Cesto de Roupas <button onclick="sendGift('Cesto de Roupas')">Presentear</button></li>
+      <li>Tapete Antiderrapante <button onclick="sendGift('Tapete Antiderrapante')">Presentear</button></li>
+      <li>Kit Toalhas de Banho <button onclick="sendGift('Kit Toalhas de Banho')">Presentear</button></li>
+      <li>Kit Toalhas de Rosto <button onclick="sendGift('Kit Toalhas de Rosto')">Presentear</button></li>
+      <li>Kit Toalha de Chão <button onclick="sendGift('Kit Toalha de Chão')">Presentear</button></li>
+    </ul>
+  </section>
+
+  <!-- PIX -->
+  <div class="pix-section">
+    <h2>💚 Prefere ajudar de outra forma?</h2>
+    <div class="pix-option">
+      🌙 Contribua para a Lua de Mel dos Noivos<br>
+      <strong>Chave PIX:</strong> (62) 99918-1086<br>
+      <em>Leandro Emanoel Monteiro da Silva - Noivo</em>
+    </div>
+    <div class="pix-option">
+      📸 Ajude a pagar o Pré-Wedding dos Noivos<br>
+      <strong>Chave PIX:</strong> 084.229.651-43<br>
+      <em>Sara Vieira Bastos - Noiva</em>
+    </div>
+  </div>
+
+  <script>
+    function sendGift(gift) {
+      const phone1 = "5562999181086";
+      const phone2 = "5562994392691";
+      const message = `Olá! Eu gostaria de presentear com: ${gift}`;
+      const url = `https://wa.me/${phone1}?text=${encodeURIComponent(message)}`;
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>
